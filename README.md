@@ -2,6 +2,12 @@
 <!-- │   Ohualtex · profile README                    │ -->
 <!-- ╰──────────────────────────────────────────────╯ -->
 
+## <img src="./assets/icons/star.svg" width="20" height="20" alt="" /> Hey, I'm Ohualtex
+
+> *“I'd rather range across domains than lock myself into one, building with a security mindset along the way.”*
+
+I'm a Software Engineering student at Fırat University and a **multidisciplinary developer** who builds across **AI**, **systems**, and the **web**, with roots in **game development**. I carry a security-minded perspective into everything I make, but I'd rather range across domains than box myself into a single one.
+
 <div align="center">
 
 <picture>
@@ -11,12 +17,6 @@
 </picture>
 
 </div>
-
-## <img src="./assets/icons/star.svg" width="20" height="20" alt="" /> Hey, I'm Ohualtex
-
-> *“I'd rather range across domains than lock myself into one, building with a security mindset along the way.”*
-
-I'm a Software Engineering student at Fırat University and a **multidisciplinary developer** who builds across **AI**, **systems**, and the **web**, with roots in **game development**. I carry a security-minded perspective into everything I make, but I'd rather range across domains than box myself into a single one.
 
 <div align="center"><img src="./assets/divider.svg" width="100%" height="12" alt="" /></div>
 
